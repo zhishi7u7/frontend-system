@@ -1,0 +1,214 @@
+/*
+ * 豆包下载页顶部导航 · 毛玻璃常驻复刻
+ *
+ * 原站写法（1440 设计稿，根字号 = 100vw / 22.5 = 64px，尺寸全部写 rem）：
+ *   .navigationWrapper  position: sticky; top: 50px; height: 0; z-index: 9; flex 居中
+ *   .navigation         800×56，圆角 100px，背景 rgba(255,255,255,.4)
+ *                       backdrop-filter: blur(15px)，边框 1px rgba(0,0,0,.05)
+ *                       阴影 0 20px 30px rgba(74,90,110,.12)
+ *   .viewItem           14px / 500 / rgba(0,0,0,.6)，当前项 .curAnchor 600 / rgba(0,0,0,.82)
+ *   .downloadButton     深色胶囊 #1f2329，hover 变 #000
+ *
+ * 零高 sticky 外层是关键：导航浮在内容之上，不占文档流，页面也不用留 padding。
+ * 玻璃效果常驻：透明度和模糊不随滚动变化，调 --glass-* 变量即可改强度。
+ */
+
+:root {
+  /* 布局（设计稿 px ÷ 64 = rem） */
+  --nav-top: 0.78125rem;              /* 50px：导航中线距视口顶部的距离 */
+  --nav-width: 12.5rem;               /* 800px */
+  --nav-height: 0.875rem;             /* 56px */
+  --nav-radius: 1.5625rem;            /* 100px */
+  --nav-pad-left: 0.3125rem;          /* 20px */
+  --nav-pad-right: 0.1875rem;         /* 12px */
+
+  /* 玻璃 */
+  --glass-blur: 15px;                 /* 模糊半径 */
+  --glass-saturate: 180%;             /* 饱和度，让底下的颜色更透亮 */
+  --glass-alpha: 0.4;                 /* 白色蒙层透明度 */
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --glass-shadow: rgba(74, 90, 110, 0.12) 0 20px 30px 0;
+
+  /* 文字与按钮 */
+  --nav-text: #000;
+  --nav-text-muted: rgba(0, 0, 0, 0.6);
+  --nav-text-hover: rgba(0, 0, 0, 0.72);
+  --nav-text-active: rgba(0, 0, 0, 0.82);
+  --nav-btn-bg: #1f2329;
+  --nav-btn-bg-hover: #000;
+  --nav-btn-text: #fff;
+}
+
+/* 设计稿等比缩放：1440 宽时 1rem = 64px。不想动根字号的话，把上面的 rem 直接换成 px 即可。 */
+html { font-size: clamp(12px, calc(100vw / 22.5), 96px); }
+
+/* 外层：零高 sticky，导航以中线对齐 top，浮在内容之上 */
+.nav-wrapper {
+  position: sticky;
+  top: var(--nav-top);
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--nav-width);
+  height: var(--nav-height);
+  padding: 0 var(--nav-pad-right) 0 var(--nav-pad-left);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--nav-radius);
+  background: rgba(255, 255, 255, var(--glass-alpha));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  box-shadow: var(--glass-shadow);
+  color: var(--nav-text);
+  font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  /* 主题切换用 easeOutQuint 缓动，先快后慢，落定柔和；底色与文字同步过渡 */
+  transition: background-color 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 品牌：图标 + 名称 */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;                    /* 8px */
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-logo {
+  display: block;
+  flex-shrink: 0;
+  width: 0.46875rem;                /* 30px */
+  aspect-ratio: 1 / 1;
+}
+
+.nav-name {
+  font-size: 0.25rem;               /* 16px */
+  font-weight: 500;
+  line-height: 0.375rem;            /* 24px */
+}
+
+/* 中间锚点列表 */
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;                    /* 40px */
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.03125rem;                  /* 2px */
+  font-size: 0.21875rem;            /* 14px */
+  font-weight: 500;
+  line-height: 0.328125rem;         /* 21px */
+  color: var(--nav-text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-item:hover { color: var(--nav-text-hover); }
+
+/* 当前区块对应项，对应原站 .curAnchor */
+.nav-item.is-active {
+  color: var(--nav-text-active);
+  font-weight: 600;
+}
+
+/* 右侧下载按钮 */
+.nav-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.0625rem;             /* 68px */
+  height: 0.5rem;                   /* 32px */
+  padding: 0.1875rem 0.3125rem;     /* 12px 20px */
+  border: 1px solid rgba(31, 35, 41, 0.9);
+  border-radius: 0.9375rem;         /* 60px */
+  background: var(--nav-btn-bg);
+  box-shadow: rgba(37, 50, 59, 0.12) 0 16px 28px 0;
+  color: var(--nav-btn-text);
+  font-size: 0.21875rem;            /* 14px */
+  font-weight: 500;
+  line-height: 0.3125rem;           /* 20px */
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.18s,
+    background-color 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-btn:hover { background: var(--nav-btn-bg-hover); }
+.nav-btn:active { transform: scale(0.97); }
+
+/* 深色底区块上：玻璃不变，文字和按钮换色 */
+.nav.is-dark {
+  background: rgba(18, 20, 24, 0.38);
+  border-color: rgba(255, 255, 255, 0.14);
+  --nav-text: #fff;
+  --nav-text-muted: rgba(255, 255, 255, 0.66);
+  --nav-text-hover: rgba(255, 255, 255, 0.85);
+  --nav-text-active: #fff;
+  --nav-btn-bg: #fff;
+  --nav-btn-bg-hover: #fff;
+  --nav-btn-text: #1f2329;
+}
+
+.nav.is-dark .nav-btn { border-color: rgba(255, 255, 255, 0.9); }
+
+/* 不支持 backdrop-filter 的浏览器：加厚蒙层，保证文字可读 */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .nav { background: rgba(255, 255, 255, 0.82); }
+  .nav.is-dark { background: rgba(18, 20, 24, 0.82); }
+}
+
+/* 窄屏：导航撑满宽度，中间列表可横向滑动 */
+@media (max-width: 720px) {
+  .nav-wrapper { top: 50px; }
+  .nav {
+    width: calc(100vw - 24px);
+    height: 52px;
+    padding: 0 6px 0 14px;
+    border-radius: 26px;
+  }
+  .nav-brand { gap: 8px; }
+  .nav-logo { width: 28px; }
+  .nav-name { font-size: 16px; line-height: 24px; }
+  .nav-list {
+    flex: 1;
+    min-width: 0;
+    gap: 18px;
+    padding: 0 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-list::-webkit-scrollbar { display: none; }
+  .nav-item { font-size: 14px; line-height: 21px; }
+  .nav-btn {
+    flex-shrink: 0;
+    min-width: 60px;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 18px;
+    font-size: 14px;
+  }
+}

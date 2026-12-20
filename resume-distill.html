@@ -1,0 +1,1742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王帅 · 简历</title>
+  <meta name="description" content="王帅的个人简历 - 软件工程本科，农业工程与信息技术硕士在读，研究方向机器视觉">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20fill%3D'%23ffffff'%2F%3E%3Crect%20x%3D'4'%20y%3D'4'%20width%3D'56'%20height%3D'56'%20fill%3D'none'%20stroke%3D'%231f2933'%20stroke-width%3D'2'%2F%3E%3Ctext%20x%3D'32'%20y%3D'46'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'34'%20text-anchor%3D'middle'%20fill%3D'%231f2933'%3E%E7%8E%8B%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <!-- 分享卡片：链接发到微信 / 群里时的预览信息。上线后把 chenmo.github.io 换成你的真实域名 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="王帅 · 简历">
+  <meta property="og:description" content="黑龙江大学软件工程本科，吉林农业大学农业工程与信息技术硕士在读，研究方向机器视觉。">
+  <meta property="og:url" content="https://chenmo.github.io/">
+  <meta property="og:image" content="https://chenmo.github.io/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    /* ============================================================
+       Distill · 学术科普风
+       正文窄栏 42rem · 行高 1.75 · 衬线正文 · 边注 · booktabs · 64rem 证据图
+       颜色只有两种职能：学术蓝 = 链接 / 引用 / 关键强调；图表橙 = 数据强调。
+       ============================================================ */
+    :root {
+      --color-ink: #1f2933;
+      --color-paper: #ffffff;
+      --color-academic-blue: #2a7ae2;
+      --color-chart-orange: #e4572e;
+      --color-muted-grey: #6b7280;
+      --color-grey-block: #f3f4f6;
+      --rule: #e5e7eb;
+
+      --font-serif: Georgia, 'Songti SC', 'STSong', 'SimSun', 'Times New Roman', serif;
+      --font-sans: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+
+      --nav-top: 22px;
+      --nav-height: 44px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
+    body {
+      margin: 0;
+      background: var(--color-paper);
+      color: var(--color-ink);
+      font-family: var(--font-serif);
+      font-size: 17px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--color-academic-blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: 100%; max-width: 720px; margin-inline: auto; padding-inline: 24px; }
+    ::selection { background: #d9e8fb; color: var(--color-ink); }
+
+    /* ============ 顶部导航：白底细线栏；首屏隐藏，滚动后弹入，回顶收起 ============ */
+    .nav-wrapper {
+      position: sticky;
+      top: var(--nav-top);
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 0;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(1024px, calc(100vw - 32px));
+      height: var(--nav-height);
+      padding: 0 10px 0 12px;
+      border: 1px solid var(--rule);
+      border-radius: 0;
+      background: var(--color-paper);
+      box-shadow: 0 1px 2px rgba(31, 41, 51, 0.05);
+      color: var(--color-ink);
+      transition: transform 0.42s var(--ease-out), opacity 0.3s ease;
+    }
+    .js .nav {
+      opacity: 0;
+      transform: translateY(calc(-100% - 24px));
+      pointer-events: none;
+    }
+    .js .nav-wrapper.is-visible .nav {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; flex-shrink: 0; }
+    .nav-brand:hover { text-decoration: none; }
+    .nav-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 4px;
+      background: var(--color-ink);
+      color: #fff;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1;
+    }
+    .nav-name { font-family: var(--font-serif); font-size: 17px; font-weight: 600; line-height: 24px; letter-spacing: -0.01em; }
+    .nav-list { display: flex; align-items: center; gap: 20px; }
+    .nav-item {
+      display: flex;
+      align-items: center;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 20px;
+      color: #4b5563;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: color 0.18s ease;
+    }
+    .nav-item:hover { color: var(--color-ink); text-decoration: none; }
+    .nav-item.is-active { color: var(--color-ink); box-shadow: inset 0 -1px 0 var(--color-ink); }
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 64px;
+      height: 32px;
+      padding: 0 14px;
+      border: 1px solid var(--color-ink);
+      border-radius: 4px;
+      background: var(--color-ink);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .nav-btn:hover { background: #111827; border-color: #111827; text-decoration: none; }
+    .nav-btn:active { transform: translateY(1px); }
+    @media (max-width: 1040px) {
+      .nav-wrapper { padding-right: 72px; }
+      .nav { width: calc(100vw - 96px); padding: 0 6px 0 10px; }
+      .nav-list { flex: 1; min-width: 0; gap: 16px; padding: 0 10px; overflow-x: auto; scrollbar-width: none; }
+      .nav-list::-webkit-scrollbar { display: none; }
+      .nav-item { flex-shrink: 0; }
+      .nav-btn { height: 30px; padding: 0 12px; }
+    }
+
+    /* ============ 区块与阅读栏 ============ */
+    main { counter-reset: sec; padding-bottom: 72px; }
+    .sec {
+      counter-increment: sec;
+      position: relative;
+      display: block;
+      min-height: 0;
+      padding: 0;
+      overflow: visible;
+    }
+    .sec + .sec {
+      margin-top: 64px;
+      padding-top: 48px;
+      border-top: 1px solid var(--rule);
+    }
+    #about { padding-top: 96px; }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-muted-grey);
+      gap: 6px;
+    }
+    .eyebrow::before { content: counter(sec, decimal-leading-zero) " —"; }
+    .sec h2 {
+      margin: 0 0 12px;
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--color-ink);
+    }
+    .sec-lead { margin: 0 0 24px; max-width: 42rem; font-size: 17px; line-height: 1.75; color: var(--color-ink); }
+
+    /* ============ 首屏：论文题名区 ============ */
+    .hero-grid { display: block; }
+    .hero-copy { max-width: 42rem; }
+    .hero-name {
+      margin: 4px 0 2px;
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 2px 16px;
+    }
+    .hero-name-cn {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(30px, 4.4vw, 36px);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--color-ink);
+    }
+    .hero-name-en {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 21px;
+      line-height: 1.3;
+      letter-spacing: 0;
+      color: var(--color-muted-grey);
+    }
+    .hero-role { margin: 2px 0 0; font-size: 21px; font-weight: 600; line-height: 1.35; color: var(--color-ink); }
+    .hero-role span { color: var(--color-muted-grey); font-weight: 400; margin: 0 2px; }
+    .hero-lead { margin: 16px 0 0; max-width: 42rem; font-size: 17px; line-height: 1.75; color: var(--color-ink); }
+    .hero-actions { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 4px;
+      border: 1px solid var(--rule);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn-primary { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
+    .btn-primary:hover { background: #111827; }
+    .btn-ghost { background: var(--color-paper); border-color: #d1d5db; color: var(--color-ink); }
+    .btn-ghost:hover { background: var(--color-grey-block); }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-muted-grey);
+    }
+    .badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--color-academic-blue); flex-shrink: 0; }
+
+    .profile-card {
+      margin-top: 40px;
+      padding: 24px;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      background: var(--color-paper);
+      box-shadow: 0 1px 2px rgba(31, 41, 51, 0.05);
+      color: var(--color-ink);
+    }
+    .profile-top { display: flex; align-items: center; gap: 14px; }
+    .avatar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 6px;
+      background: var(--color-grey-block);
+      color: var(--color-ink);
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1;
+    }
+    .profile-top strong { display: block; font-size: 17px; font-weight: 600; line-height: 1.4; }
+    .profile-top div span { display: block; font-family: var(--font-sans); font-size: 12px; line-height: 1.4; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted-grey); }
+    .profile-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin: 20px 0 16px;
+      padding: 14px 0;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .profile-stats > div { padding: 0 16px; border-left: 1px solid var(--rule); }
+    .profile-stats > div:first-child { border-left: 0; padding-left: 0; }
+    .profile-stats b { display: block; font-size: 26px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+    .profile-stats b span { font-size: 15px; font-weight: 400; color: var(--color-muted-grey); margin-left: 2px; }
+    .profile-stats small { display: block; margin-top: 2px; font-family: var(--font-sans); font-size: 12px; line-height: 1.5; color: var(--color-muted-grey); }
+    .profile-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.6; color: var(--color-ink); }
+    .profile-list li { display: flex; gap: 16px; }
+    .profile-list span { width: 48px; flex-shrink: 0; padding-top: 2px; font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted-grey); }
+
+    /* 首屏底部：向下滑动提示 */
+    .hero-scroll {
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      z-index: 15;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      transform: translateX(-50%);
+      color: var(--color-muted-grey);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      opacity: 1;
+      transition: color 0.2s ease, opacity 0.35s ease, visibility 0s linear 0.35s;
+    }
+    .hero-scroll:hover { color: var(--color-ink); text-decoration: none; }
+    .js .hero-scroll { opacity: 1; visibility: visible; pointer-events: auto; }
+    .js .hero-scroll.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .hero-scroll .chev { width: 12px; height: 12px; animation: scrollNudge 2.8s ease-in-out infinite; }
+    @keyframes scrollNudge {
+      0%, 55%, 100% { transform: translateY(0); opacity: 0.55; }
+      72% { transform: translateY(3px); opacity: 0.95; }
+    }
+    @media (max-width: 640px) {
+      #about { padding-top: 84px; }
+      .hero-name { gap: 2px 12px; }
+      .hero-name-cn { font-size: 30px; }
+      .hero-name-en { font-size: 18px; }
+      .hero-role { font-size: 18px; }
+      .hero-scroll { position: static; transform: none; display: flex; width: fit-content; justify-content: center; margin: 28px auto 0; }
+      .profile-stats > div { padding: 0 10px; }
+      .profile-stats b { font-size: 21px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero-scroll .chev { animation: none; } }
+
+
+    /* ============ 经历条目（实习 / 校园） ============ */
+    .timeline { display: flex; flex-direction: column; margin-top: 8px; }
+    .job { display: block; padding: 24px 0 4px; border-top: 1px solid var(--rule); }
+    .job:first-child { border-top: 0; padding-top: 8px; }
+    .job-meta { display: flex; flex-direction: column; gap: 1px; margin-bottom: 4px; }
+    .job-time { font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1.5; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted-grey); }
+    .job-company { font-size: 21px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+    .job-role { font-family: var(--font-sans); font-size: 13px; line-height: 1.5; color: var(--color-muted-grey); }
+    .job-desc { margin: 4px 0 0; padding-left: 20px; color: var(--color-ink); font-size: 17px; line-height: 1.75; display: flex; flex-direction: column; gap: 0; }
+    .job-desc li::marker { color: var(--color-muted-grey); }
+
+    /* 校园经历里的职务与分组 */
+    .campus-group + .campus-group { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--rule); }
+    .campus-group .group-label { display: block; margin: 0 0 2px; font-family: var(--font-sans); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted-grey); }
+    .campus-group .job-desc { font-size: 15px; line-height: 1.75; padding-left: 18px; }
+
+    /* ============ 项目经历 ============ */
+    .proj-featured, .showcase { display: block; }
+    .proj-visual, .proj-stack { display: none !important; }
+    .proj-featured {
+      position: relative;
+      margin-top: 20px;
+      padding: 24px 0 8px;
+      border: 0;
+      border-top: 1px solid var(--rule);
+      border-radius: 0;
+      background: none;
+      overflow: visible;
+    }
+    .proj-featured::before { display: none; }
+    .proj-featured-grid { display: block; margin-top: 0; }
+    .proj-showcase { display: block; margin-top: 0; }
+    .showcase {
+      margin-top: 0;
+      padding: 24px 0 8px;
+      border: 0;
+      border-top: 1px solid var(--rule);
+      border-radius: 0;
+      background: none;
+      overflow: visible;
+    }
+    .showcase:hover { border-color: var(--rule); background: none; }
+    .showcase-info { padding: 0; }
+    .proj-featured-badge {
+      display: inline-block;
+      margin-bottom: 6px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      color: var(--color-academic-blue);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .project-num { display: inline-block; font-family: var(--font-sans); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; color: var(--color-muted-grey); }
+    .proj-featured-info h3, .showcase-info h3 { margin: 0; font-size: 21px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+    .proj-date { margin: 2px 0 8px; font-family: var(--font-sans); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted-grey); }
+    .proj-desc { margin: 0; font-size: 17px; line-height: 1.75; color: var(--color-ink); }
+    .proj-desc strong { font-weight: 600; }
+    .proj-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 18px 0 12px; }
+    .showcase-info .proj-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .proj-kpis .kpi { padding-top: 8px; border-top: 1px solid var(--rule); }
+    .proj-kpis .kpi b { display: block; font-size: 28px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+    .proj-kpis .kpi span { display: block; margin-top: 2px; font-family: var(--font-sans); font-size: 12px; line-height: 1.5; color: var(--color-muted-grey); }
+    .tags { display: flex; flex-wrap: wrap; align-items: baseline; margin: 8px 0 0; font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1.6; color: var(--color-muted-grey); }
+    .tags span { padding: 0; border: 0; border-radius: 0; background: none; color: var(--color-muted-grey); font-size: 12px; }
+    .tags span + span::before { content: "·"; margin: 0 7px; color: #9ca3af; }
+    .proj-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; font-size: 15px; }
+    .proj-links a { padding: 0; border: 0; border-radius: 0; background: none; color: var(--color-academic-blue); font-family: var(--font-serif); font-size: 15px; text-decoration: none; }
+    .proj-links a:hover { text-decoration: underline; }
+    .proj-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 14px;
+      padding: 0 12px;
+      height: 32px;
+      border: 1px solid #d1d5db;
+      border-radius: 4px;
+      background: var(--color-paper);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .proj-toggle:hover { background: var(--color-grey-block); }
+    .proj-toggle::after { content: "+"; font-size: 15px; line-height: 1; }
+    .project.is-open .proj-toggle::after { content: "−"; }
+    .proj-detail { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.42s var(--ease-out); }
+    .proj-detail > div { overflow: hidden; }
+    .project.is-open .proj-detail { grid-template-rows: 1fr; }
+    .proj-detail ol {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .proj-detail li { font-size: 15px; line-height: 1.75; color: var(--color-ink); }
+    .proj-detail b { font-weight: 600; margin-right: 6px; color: var(--color-ink); }
+
+    /* ============ 作品展示：清单式，一条一行 ============ */
+    .work-grid { display: flex; flex-direction: column; margin-top: 8px; }
+    .work { padding: 22px 0 6px; border-top: 1px solid var(--rule); border-radius: 0; background: none; box-shadow: none; }
+    .work:last-child { padding-bottom: 8px; }
+    .work:hover { background: none; box-shadow: none; transform: none; }
+    .work-thumb { display: none; }
+    .work-body { padding: 0; }
+    .work-body h3 { margin: 0 0 2px; font-size: 21px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+    .work-body p { margin: 0 0 6px; color: var(--color-ink); font-size: 15px; line-height: 1.75; }
+    .work-links { display: flex; gap: 16px; margin-top: 6px; font-size: 15px; }
+    .work-links a { color: var(--color-academic-blue); font-family: var(--font-serif); font-size: 15px; }
+    .work-links a:hover { text-decoration: underline; }
+
+    /* ============ 技能清单 / 校园两组信息卡 ============ */
+    .skill-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; margin-top: 20px; }
+    .skill-card { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+    .skill-card h3 {
+      display: block;
+      margin: 0 0 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: 0;
+    }
+    .skill-card h3::before { display: none; }
+
+    /* ============ 书板表格 booktabs ============ */
+    .table-wrap { margin: 24px 0 16px; overflow-x: auto; }
+    table.booktabs { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+    table.booktabs th, table.booktabs td { padding: 8px 12px; text-align: left; vertical-align: top; }
+    table.booktabs thead th {
+      border-top: 2px solid var(--color-ink);
+      border-bottom: 1px solid var(--color-ink);
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-ink);
+    }
+    table.booktabs tbody tr:last-child td { border-bottom: 2px solid var(--color-ink); }
+    table.booktabs .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    table.booktabs .nowrap { white-space: nowrap; }
+    table.booktabs tbody td { font-size: 14px; }
+
+    /* ============ 边注 Sidenote ============ */
+    .has-sidenote { position: relative; }
+    .sidenote { font-size: 12px; line-height: 1.5; color: var(--color-muted-grey); }
+    @media (min-width: 1280px) {
+      .has-sidenote > .sidenote { position: absolute; left: calc(100% + 24px); top: 0; width: 200px; }
+    }
+    @media (max-width: 1279px) {
+      .has-sidenote > .sidenote { display: block; margin-top: 8px; padding: 12px; background: var(--color-grey-block); border-radius: 4px; }
+    }
+    .sn-ref { font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1; vertical-align: super; margin-left: 2px; color: var(--color-academic-blue); }
+
+    /* ============ 证据图 Evidence Figure（突破版心到 64rem） ============ */
+    .figure-wide {
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(64rem, calc(100vw - 48px));
+      margin: 36px 0 8px;
+    }
+    .figure-wide svg { display: block; width: 100%; height: auto; }
+    .fig-caption { margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--color-muted-grey); }
+    .fig-caption strong { font-weight: 600; color: var(--color-ink); }
+
+    /* ============ 上标引用 + 参考文献 ============ */
+    .cite { font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1; vertical-align: super; margin-left: 2px; white-space: nowrap; }
+    .cite a { color: var(--color-academic-blue); text-decoration: none; }
+    .cite a:hover { text-decoration: underline; }
+    .refs { list-style: none; margin: 20px 0 0; padding: 0; counter-reset: ref; }
+    .ref { position: relative; padding: 10px 0 10px 34px; font-size: 13px; line-height: 1.6; border-top: 1px solid var(--rule); }
+    .ref:last-child { border-bottom: 1px solid var(--rule); }
+    .ref::before { counter-increment: ref; content: "[" counter(ref) "]"; position: absolute; left: 0; top: 10px; font-family: var(--font-sans); font-size: 12px; color: var(--color-muted-grey); }
+    .ref-link { color: var(--color-academic-blue); }
+    .ref-link:hover { text-decoration: underline; }
+    .ref-src { margin-left: 8px; font-family: var(--font-sans); font-size: 12px; color: var(--color-muted-grey); white-space: nowrap; }
+    .ref { transition: background-color 0.25s ease; }
+    .ref.cite-flash { background: #eaf3fd; }
+
+
+    /* ============ 联系我 ============ */
+    .contact-wrap { display: block; text-align: left; }
+    .contact-title {
+      margin: 0 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.6vw, 36px);
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--color-ink);
+    }
+    .contact-wrap .sec-lead { margin-inline: 0; }
+    .contact-mail { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 14px; margin-top: 16px; }
+    .contact-mail a {
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--color-academic-blue);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(42, 122, 226, 0.35);
+      padding-bottom: 1px;
+    }
+    .contact-mail a:hover { text-decoration: none; border-color: var(--color-academic-blue); }
+    .contact-wechat { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-top: 12px; font-size: 15px; color: var(--color-muted-grey); }
+    .contact-wechat strong { color: var(--color-ink); font-weight: 600; letter-spacing: 0.01em; }
+    .copy-btn {
+      height: 30px;
+      padding: 0 10px;
+      border: 1px solid #d1d5db;
+      border-radius: 4px;
+      background: var(--color-paper);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.18s ease;
+    }
+    .copy-btn:hover { background: var(--color-grey-block); }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; font-size: 15px; }
+    .contact-links a { color: var(--color-academic-blue); text-decoration: none; }
+    .contact-links a:hover { text-decoration: underline; }
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      color: var(--color-muted-grey);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    /* ============ 右上角「更多」按钮 + 面板（与顶部导航同步显隐） ============ */
+    .fab {
+      position: fixed;
+      top: 2px;
+      right: 24px;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      font-family: var(--font-sans);
+      pointer-events: none;
+      transition: transform 0.42s var(--ease-out), opacity 0.3s ease, visibility 0s linear 0.42s;
+    }
+    .fab-btn, .fab-panel { pointer-events: auto; }
+    .js .fab:not(.is-shown) .fab-btn, .js .fab:not(.is-shown) .fab-panel { pointer-events: none; }
+    .js .fab {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-64px);
+    }
+    .js .fab.is-shown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: none;
+      transform: translateY(0);
+      transition: transform 0.42s var(--ease-out), opacity 0.3s ease, visibility 0s;
+    }
+    .fab-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      padding: 0;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: var(--color-paper);
+      color: var(--color-ink);
+      box-shadow: 0 1px 2px rgba(31, 41, 51, 0.05);
+      cursor: pointer;
+      transition: background-color 0.18s ease;
+    }
+    .fab-btn:hover { background: var(--color-grey-block); }
+    .fab-btn:active { transform: scale(0.96); }
+    .fab-btn svg { width: 18px; height: 18px; transition: transform 0.3s var(--ease-out); }
+    .fab.is-open .fab-btn svg { transform: rotate(45deg); }
+    .fab-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 196px;
+      padding: 8px;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      background: var(--color-paper);
+      box-shadow: 0 1px 2px rgba(31, 41, 51, 0.05);
+      transform: translateY(-6px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 0.28s var(--ease-out), opacity 0.2s ease, visibility 0s linear 0.28s;
+    }
+    .fab.is-open .fab-panel {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: transform 0.28s var(--ease-out), opacity 0.2s ease, visibility 0s;
+    }
+    .fab-panel small {
+      padding: 4px 8px 6px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-muted-grey);
+    }
+    .fab-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      width: 100%;
+      padding: 8px;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--color-ink);
+      text-align: left;
+      text-decoration: none;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: background-color 0.18s ease;
+    }
+    .fab-link:hover { background: var(--color-grey-block); text-decoration: none; }
+    .fab-link:focus-visible { outline: 2px solid var(--color-academic-blue); outline-offset: 2px; }
+    .fab-link span { font-family: var(--font-sans); font-size: 12px; color: var(--color-muted-grey); }
+    .fab-link[data-now-toggle] { align-items: center; }
+    .fab-link[data-now-toggle] span { display: inline-flex; align-items: center; gap: 6px; }
+    .fab-link[data-now-toggle] span::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-right: 1.4px solid currentColor;
+      border-bottom: 1.4px solid currentColor;
+      transform: rotate(45deg) translateY(-2px);
+      transition: transform 0.26s var(--ease-out);
+    }
+    .fab-link[data-now-toggle][aria-expanded="true"] span::after { transform: rotate(-135deg) translateY(-1px); }
+    .fab-link[data-now-toggle][aria-expanded="true"] { background: var(--color-grey-block); }
+    .now-pop { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.32s var(--ease-out); }
+    .now-pop > div { overflow: hidden; }
+    .now-pop.is-open { grid-template-rows: 1fr; }
+    .now-list {
+      list-style: none;
+      margin: 4px 0;
+      padding: 8px 8px 0;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      counter-reset: now;
+      max-width: 240px;
+    }
+    .now-item { display: flex; align-items: flex-start; gap: 6px; font-family: var(--font-serif); font-size: 13px; line-height: 1.5; color: #374151; }
+    .now-item::before {
+      counter-increment: now;
+      content: counter(now) ".";
+      flex-shrink: 0;
+      width: 12px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      color: var(--color-muted-grey);
+      font-variant-numeric: tabular-nums;
+    }
+    @media (max-width: 640px) {
+      .fab { top: 2px; right: 16px; }
+      .fab-btn { width: 40px; height: 40px; }
+    }
+
+    /* ============ 右下角 PDF 按钮 + 全屏预览 ============ */
+    .pdf-fab {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: var(--color-paper);
+      color: var(--color-ink);
+      box-shadow: 0 1px 2px rgba(31, 41, 51, 0.05);
+      cursor: pointer;
+      transition: transform 0.18s ease, background-color 0.18s ease;
+    }
+    .pdf-fab:hover { background: var(--color-grey-block); }
+    .pdf-fab:active { transform: scale(0.96); }
+    /* 与顶部导航同一套显隐：首屏隐藏，滚过 100px 后从下方弹入 */
+    .js .pdf-fab {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(64px);
+      transition: transform 0.42s var(--ease-out), opacity 0.3s ease, visibility 0s linear 0.42s, background-color 0.18s ease;
+    }
+    .js .pdf-fab.is-shown {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: transform 0.42s var(--ease-out), opacity 0.3s ease, visibility 0s, background-color 0.18s ease;
+    }
+    .js .pdf-fab.is-shown:active { transform: scale(0.96); }
+    .js .pdf-fab.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: transform 0.3s var(--ease-out), opacity 0.2s ease, visibility 0s, background-color 0.18s ease;
+    }
+    .js .pdf-fab.is-open:active { transform: scale(0.96); }
+    .pdf-fab svg { position: absolute; width: 20px; height: 20px; transition: opacity 0.22s ease, transform 0.32s var(--ease-out); }
+    .pdf-fab .pdf-icon { opacity: 1; transform: rotate(0) scale(1); }
+    .pdf-fab .x-icon { opacity: 0; transform: rotate(-45deg) scale(0.6); }
+    .pdf-fab.is-open .pdf-icon { opacity: 0; transform: rotate(45deg) scale(0.6); }
+    .pdf-fab.is-open .x-icon { opacity: 1; transform: rotate(0) scale(1); }
+
+    .pdf-viewer {
+      position: fixed;
+      inset: 0;
+      z-index: 25;
+      display: flex;
+      flex-direction: column;
+      visibility: hidden;
+      pointer-events: none;
+      transition: visibility 0s linear 0.36s;
+    }
+    .pdf-viewer.is-open { visibility: visible; pointer-events: auto; transition: visibility 0s; }
+    .pdf-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--color-paper);
+      clip-path: circle(0px at var(--pdf-x, calc(100% - 51px)) var(--pdf-y, calc(100% - 180px)));
+      will-change: clip-path;
+      transition: clip-path 0.36s cubic-bezier(0.42, 0, 1, 1);
+    }
+    .pdf-viewer.is-open .pdf-bg {
+      clip-path: circle(var(--pdf-r, 150vmax) at var(--pdf-x, calc(100% - 51px)) var(--pdf-y, calc(100% - 180px)));
+      transition: clip-path 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .pdf-sheet { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; height: 100%; opacity: 0; transform: translateY(6px) scale(0.985); transition: opacity 0.2s ease, transform 0.26s var(--ease-out); }
+    .pdf-viewer.is-open .pdf-sheet { opacity: 1; transform: none; transition: opacity 0.24s ease 0.06s, transform 0.32s var(--ease-out) 0.03s; }
+    .pdf-frame { opacity: 0; transition: opacity 0.16s ease; }
+    .pdf-viewer.is-open .pdf-frame { opacity: 1; transition: opacity 0.26s ease 0.1s; }
+    @media (prefers-reduced-motion: reduce) {
+      .pdf-bg, .pdf-sheet, .pdf-frame { transition: none !important; }
+      .pdf-bg { clip-path: none; }
+      .pdf-sheet, .pdf-frame { opacity: 1; transform: none; }
+    }
+    .pdf-bar { display: flex; align-items: center; gap: 12px; flex-shrink: 0; padding: 16px 24px; border-bottom: 1px solid var(--rule); background: var(--color-paper); }
+    .pdf-bar .pdf-tag { display: inline-flex; align-items: center; justify-content: center; height: 24px; padding: 0 8px; border-radius: 4px; background: var(--color-ink); color: #fff; font-family: var(--font-sans); font-size: 11px; font-weight: 500; letter-spacing: 0.06em; }
+    .pdf-bar strong { font-size: 15px; font-weight: 600; letter-spacing: 0; }
+    .pdf-bar .pdf-size { font-family: var(--font-sans); font-size: 12px; color: var(--color-muted-grey); }
+    .pdf-frame-wrap { flex: 1; min-height: 0; padding: 20px 24px 24px; }
+    .pdf-frame { display: block; width: 100%; height: 100%; border: 1px solid var(--rule); border-radius: 0; background: #fff; box-shadow: none; }
+    body.pdf-open { overflow: hidden; }
+    body.pdf-open .fab-btn, body.pdf-open .fab-panel { opacity: 0; visibility: hidden; pointer-events: none; }
+    @media (max-width: 640px) {
+      .pdf-fab { right: 16px; bottom: 16px; width: 40px; height: 40px; }
+      .pdf-fab svg { width: 18px; height: 18px; }
+      .pdf-bar { padding: 12px 16px; gap: 10px; }
+      .pdf-bar .pdf-size { display: none; }
+      .pdf-frame-wrap { padding: 12px 12px 16px; }
+    }
+
+    /* ============ 进入视口后的淡入上移 ============ */
+    .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .js .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .proj-detail { transition: none; }
+      .nav { transition: none; }
+      .js .fab, .js .pdf-fab, .hero-scroll { transition: none; }
+    }
+
+    /* ============ 响应式 ============ */
+    @media (max-width: 980px) {
+      .skill-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
+    @media (max-width: 640px) {
+      .sec + .sec { margin-top: 48px; padding-top: 36px; }
+      .sec h2 { font-size: 24px; }
+      .sec-lead, .hero-lead { font-size: 16px; }
+      .proj-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+      .showcase-info .proj-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .job-desc { font-size: 16px; }
+      .profile-card { padding: 20px 18px; }
+      .profile-list span { width: 44px; }
+      .contact-title { font-size: 26px; }
+      .contact-mail a { font-size: 18px; }
+      .foot { flex-direction: column; gap: 4px; }
+      table.booktabs th, table.booktabs td { padding: 8px 8px; }
+      .fig-caption { font-size: 12px; }
+    }
+
+    /* ============ 打印 / 导出 PDF ============ */
+    @media print {
+      .nav-wrapper, .fab, .pdf-fab, .pdf-viewer, .hero-actions, .hero-scroll, .contact-links, .copy-btn, .btn,
+      .proj-toggle, .work-links, .ref-arrow { display: none !important; }
+      body { background: #fff !important; color: #111 !important; }
+      .sec { margin-top: 20px !important; padding-top: 16px !important; border-top: 1px solid #ddd !important; }
+      #about { padding-top: 0 !important; border-top: 0 !important; margin-top: 0 !important; }
+      .profile-card { box-shadow: none !important; }
+      .figure-wide { left: 0; transform: none; width: 100%; }
+      .has-sidenote > .sidenote { position: static !important; width: auto !important; }
+      .job { break-inside: avoid; }
+      a { color: #111 !important; }
+    }
+
+    .has-sidenote > p { margin: 0; font-size: 17px; line-height: 1.75; }
+    @media (max-width: 640px) { .has-sidenote > p { font-size: 16px; } }
+  </style>
+</head>
+<body>
+
+  <!-- 顶部导航：白底细线栏，滚动后弹入 / 回顶收起 -->
+  <div class="nav-wrapper" data-glass-nav>
+    <nav class="nav" aria-label="主导航">
+      <a class="nav-brand" href="#about" aria-label="回到顶部">
+        <span class="nav-logo">王</span>
+        <span class="nav-name">王帅</span>
+      </a>
+      <div class="nav-list">
+        <a class="nav-item" href="#about">关于我</a>
+        <a class="nav-item" href="#education">教育背景</a>
+        <a class="nav-item" href="#internship">实习经历</a>
+        <a class="nav-item" href="#projects">项目经历</a>
+        <a class="nav-item" href="#works">作品展示</a>
+        <a class="nav-item" href="#campus">校园经历</a>
+        <a class="nav-item" href="#skills">技能清单</a>
+      </div>
+      <a class="nav-btn" href="#contact">联系我</a>
+    </nav>
+  </div>
+
+  <!-- 右上角浮动导航：与顶部大导航同步显隐，点开向下展开「最近在做 / 文章笔记」 -->
+  <div class="fab" data-fab>
+    <button type="button" class="fab-btn" aria-expanded="false" aria-controls="fabPanel" aria-label="更多导航">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="fab-panel" id="fabPanel" role="menu" aria-label="更多导航">
+      <small>MORE</small>
+      <button type="button" class="fab-link" data-now-toggle aria-expanded="false" aria-controls="nowPop">最近在做 <span>Now</span></button>
+      <div class="now-pop" id="nowPop" data-now-pop>
+        <div>
+          <ol class="now-list">
+            <li class="now-item">正在学 Three.js 渲染管线，准备重做作品集里的粒子作品</li>
+            <li class="now-item">把简历站写成零依赖单文件，也就是你现在看到的这份</li>
+            <li class="now-item">在读《你不知道的 JavaScript》，每周整理一篇笔记</li>
+            <li class="now-item">求职中：2026 届前端开发，北京 / 可远程</li>
+          </ol>
+        </div>
+      </div>
+      <a class="fab-link" href="#notes" role="menuitem">参考文献 <span>References ↗</span></a>
+    </div>
+  </div>
+
+  <!-- 右下角 PDF 简历按钮 -->
+  <button type="button" class="pdf-fab" data-pdf-toggle aria-label="查看 PDF 简历" aria-expanded="false" aria-controls="pdfViewer">
+    <svg class="pdf-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><text x="12" y="16.6" text-anchor="middle" font-size="5.6" font-weight="700" font-family="system-ui, sans-serif" fill="currentColor">PDF</text></svg>
+    <svg class="x-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  </button>
+
+  <!-- PDF 简历全屏预览：点右下角 PDF 按钮，从按钮扩散到全屏；再点一次收回 -->
+  <div class="pdf-viewer" id="pdfViewer" data-pdf-viewer role="dialog" aria-modal="true" aria-label="PDF 简历预览" aria-hidden="true">
+    <div class="pdf-bg" aria-hidden="true"></div>
+    <div class="pdf-sheet">
+      <header class="pdf-bar">
+        <span class="pdf-tag">PDF</span>
+        <strong>王帅 · 简历</strong>
+        <span class="pdf-size">558 KB</span>
+      </header>
+      <div class="pdf-frame-wrap">
+        <iframe class="pdf-frame" data-src="resume.pdf" title="王帅的 PDF 简历"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 关于我 -->
+    <section id="about" class="sec">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Curriculum Vitae</span>
+          <h1 class="hero-name">
+            <span class="hero-name-cn">王帅</span>
+            <span class="hero-name-en" lang="en">WangShuai</span>
+          </h1>
+          <p class="hero-role">软件工程 <span>·</span> 机器视觉方向</p>
+          <p class="hero-lead">黑龙江大学软件工程本科，吉林农业大学农业工程与信息技术硕士在读，研究方向机器视觉。熟悉机器学习、深度学习与计算机视觉，喜欢把想法做成看得见、用得顺的东西。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#education">查看教育背景</a>
+            <button type="button" class="btn btn-ghost" data-pdf-toggle>下载 PDF 简历</button>
+            <a class="btn btn-ghost" href="#contact">联系我</a>
+          </div>
+          <span class="badge"><i class="dot"></i>男 · 24 岁 · 长春市 · 一周内可到岗</span>
+        </div>
+        <aside class="profile-card reveal">
+          <div class="profile-top">
+            <span class="avatar">王</span>
+            <div>
+              <strong>王帅</strong>
+              <span>M.Sc. Candidate · Machine Vision</span>
+            </div>
+          </div>
+          <div class="profile-stats">
+            <div><b>8.005<span>/10</span></b><small>本科 GPA</small></div>
+            <div><b>3.76<span>/5</span></b><small>硕士 GPA</small></div>
+            <div><b>前25<span>%</span></b><small>本科年级排名</small></div>
+          </div>
+          <ul class="profile-list">
+            <li><span>性别</span>男 · 24 岁</li>
+            <li><span>电话</span>18345940955</li>
+            <li><span>邮箱</span>Wangshuai_mat@outlook.com</li>
+            <li><span>现居</span>长春市</li>
+            <li><span>到岗</span>一周内</li>
+          </ul>
+        </aside>
+      </div>
+
+      <a class="hero-scroll" href="#education" aria-label="向下滑动查看下一屏">
+        <span>向下滑动</span>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- 教育背景 -->
+    <section id="education" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Education</span>
+        <h2>教育背景</h2>
+        <p class="sec-lead">本科软件工程，硕士阶段转向农业工程与信息技术，研究方向为机器视觉。</p>
+
+        <div class="table-wrap">
+          <table class="booktabs">
+            <thead>
+              <tr><th scope="col">时间</th><th scope="col">院校</th><th scope="col">专业 · 学位</th><th scope="col" class="num">GPA</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="nowrap">2020.09 — 2024.07</td><td>黑龙江大学</td><td>软件工程 · 本科</td><td class="num">8.005 / 10</td></tr>
+              <tr><td class="nowrap">2025.09 — 至今</td><td>吉林农业大学</td><td>农业工程与信息技术 · 硕士</td><td class="num">3.76 / 5</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="has-sidenote">
+          <p>本科年级排名前 25%。主修课程：项目管理（97）、软件需求分析（96）、软件设计与体系结构（92）、人机交互的软件方法（95）、数据库（91）等。硕士研究方向：机器视觉；主修课程：机器学习（95）、深度学习（93）、计算机视觉（91）、生成式人工智能（97）、高级算法设计与分析（91）等。<sup class="sn-ref">1</sup></p>
+          <aside class="sidenote">本科 GPA 为 10 分制，硕士 GPA 为 5 分制，满分不同，不直接横向比较。</aside>
+        </div>
+
+        <figure class="figure-wide" id="fig-1">
+          <svg class="chart-score" viewBox="0 0 1024 486" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图 1：本科与硕士阶段主修课程成绩点图。本科课程：项目管理 97、软件需求分析 96、软件设计与体系结构 92、人机交互的软件方法 95、数据库 91；硕士课程：机器学习 95、深度学习 93、计算机视觉 91、生成式人工智能 97、高级算法设计与分析 91。"><line x1="232.0" y1="42" x2="232.0" y2="420" stroke="#e5e7eb" stroke-width="1"/><line x1="232.0" y1="420" x2="232.0" y2="426" stroke="#1f2933" stroke-width="1"/><text x="232.0" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">85</text><line x1="475.3" y1="42" x2="475.3" y2="420" stroke="#e5e7eb" stroke-width="1"/><line x1="475.3" y1="420" x2="475.3" y2="426" stroke="#1f2933" stroke-width="1"/><text x="475.3" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">90</text><line x1="718.7" y1="42" x2="718.7" y2="420" stroke="#e5e7eb" stroke-width="1"/><line x1="718.7" y1="420" x2="718.7" y2="426" stroke="#1f2933" stroke-width="1"/><text x="718.7" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">95</text><line x1="962.0" y1="42" x2="962.0" y2="420" stroke="#e5e7eb" stroke-width="1"/><line x1="962.0" y1="420" x2="962.0" y2="426" stroke="#1f2933" stroke-width="1"/><text x="962.0" y="442" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">100</text><line x1="232" y1="420" x2="962" y2="420" stroke="#1f2933" stroke-width="1"/><text x="962" y="470" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#6b7280">成绩（百分制）</text><text x="0" y="54" font-family="system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0.7" fill="#6b7280">本科课程</text><line x1="0" y1="61" x2="962" y2="61" stroke="#e5e7eb" stroke-width="1"/><text x="208" y="75" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">项目管理</text><line x1="220" y1="70" x2="806.0" y2="70" stroke="#e5e7eb" stroke-width="1"/><circle cx="816.0" cy="70" r="6.5" fill="#e4572e"/><text x="828.0" y="74.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">97</text><text x="208" y="107" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">软件需求分析</text><line x1="220" y1="102" x2="757.3" y2="102" stroke="#e5e7eb" stroke-width="1"/><circle cx="767.3" cy="102" r="6.5" fill="#e4572e"/><text x="779.3" y="106.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">96</text><text x="208" y="139" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">软件设计与体系结构</text><line x1="220" y1="134" x2="562.7" y2="134" stroke="#e5e7eb" stroke-width="1"/><circle cx="572.7" cy="134" r="6.5" fill="#e4572e"/><text x="584.7" y="138.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">92</text><text x="208" y="171" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">人机交互的软件方法</text><line x1="220" y1="166" x2="708.7" y2="166" stroke="#e5e7eb" stroke-width="1"/><circle cx="718.7" cy="166" r="6.5" fill="#e4572e"/><text x="730.7" y="170.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">95</text><text x="208" y="203" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">数据库</text><line x1="220" y1="198" x2="514.0" y2="198" stroke="#e5e7eb" stroke-width="1"/><circle cx="524.0" cy="198" r="6.5" fill="#e4572e"/><text x="536.0" y="202.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">91</text><text x="0" y="236" font-family="system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="0.7" fill="#6b7280">硕士课程</text><line x1="0" y1="243" x2="962" y2="243" stroke="#e5e7eb" stroke-width="1"/><text x="208" y="257" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">机器学习</text><line x1="220" y1="252" x2="708.7" y2="252" stroke="#e5e7eb" stroke-width="1"/><circle cx="718.7" cy="252" r="6.5" fill="#e4572e"/><text x="730.7" y="256.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">95</text><text x="208" y="289" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">深度学习</text><line x1="220" y1="284" x2="611.3" y2="284" stroke="#e5e7eb" stroke-width="1"/><circle cx="621.3" cy="284" r="6.5" fill="#e4572e"/><text x="633.3" y="288.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">93</text><text x="208" y="321" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">计算机视觉</text><line x1="220" y1="316" x2="514.0" y2="316" stroke="#e5e7eb" stroke-width="1"/><circle cx="524.0" cy="316" r="6.5" fill="#e4572e"/><text x="536.0" y="320.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">91</text><text x="208" y="353" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">生成式人工智能</text><line x1="220" y1="348" x2="806.0" y2="348" stroke="#e5e7eb" stroke-width="1"/><circle cx="816.0" cy="348" r="6.5" fill="#e4572e"/><text x="828.0" y="352.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">97</text><text x="208" y="385" text-anchor="end" font-family="Georgia, Songti SC, serif" font-size="15" fill="#1f2933">高级算法设计与分析</text><line x1="220" y1="380" x2="514.0" y2="380" stroke="#e5e7eb" stroke-width="1"/><circle cx="524.0" cy="380" r="6.5" fill="#e4572e"/><text x="536.0" y="384.5" font-family="system-ui, sans-serif" font-size="12" font-weight="500" fill="#1f2933">91</text></svg>
+          <figcaption class="fig-caption">图 1：本科与硕士阶段主修课程成绩（百分制，共 10 门）。数据来源：个人成绩单。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 实习经历 -->
+    <section id="internship" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Internship</span>
+        <h2>实习经历</h2>
+        <p class="sec-lead">三段实习，从业务页面到工程化，一步步把代码写到能上线。<sup class="cite"><a href="#ref-3" aria-label="参考文献 3">[3]</a></sup></p>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-time">2025.07 — 2025.10</span>
+              <strong class="job-company">星云科技</strong>
+              <span class="job-role">前端开发实习生</span>
+            </div>
+            <ul class="job-desc">
+              <li>参与 AI 工作台业务开发，负责 6 个页面的组件拆分与状态管理。</li>
+              <li>列表页首屏渲染从 1.8s 优化到 0.6s，包体减小 25%。</li>
+              <li>为公共组件补齐 40+ 单元测试，覆盖率提升到 78%。</li>
+            </ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-time">2024.07 — 2024.09</span>
+              <strong class="job-company">蓝鲸数据</strong>
+              <span class="job-role">前端实习生</span>
+            </div>
+            <ul class="job-desc">
+              <li>数据可视化看板开发，封装 12 个 ECharts 图表组件。</li>
+              <li>用 Web Worker 处理 10 万级数据聚合，交互卡顿明显减少。</li>
+            </ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-meta">
+              <span class="job-time">2023.07 — 2023.09</span>
+              <strong class="job-company">方寸工作室</strong>
+              <span class="job-role">前端开发实习生</span>
+            </div>
+            <ul class="job-desc">
+              <li>独立完成 6 个企业官网页面的响应式开发与动效实现。</li>
+              <li>整理常用布局与动效模板，交付周期缩短约 30%。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 项目经历（深色区块，导航自动切换为深色样式） -->
+    <section id="projects" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Projects</span>
+        <h2>项目经历</h2>
+        <p class="sec-lead">挑几个能代表我的项目，从设计到上线都由我主导或深度参与。点「查看详情」看 STAR 拆解。<sup class="cite"><a href="#ref-1" aria-label="参考文献 1">[1]</a></sup></p>
+
+        <!-- 主推项目：大卡片 + 右侧叠放组件示意（悬停展开） -->
+        <article class="project proj-featured reveal">
+          <span class="proj-featured-badge">★ 核心项目</span>
+          <div class="proj-featured-grid">
+            <div class="proj-featured-info">
+              <h3>Atlas 设计系统</h3>
+              <p class="proj-date">2025.03 — 至今 · 校园开源项目</p>
+              <p class="proj-desc">跨端 React 组件库，<strong>60+ 组件</strong>、完整的 Design Token 与可访问性检查，服务 <strong>8 条业务线</strong>。统一了按钮、表单、弹层等基础件的用法，让新页面从「拼样式」变成「拼语义」。</p>
+              <div class="proj-kpis">
+                <div class="kpi"><b>60+</b><span>上线组件</span></div>
+                <div class="kpi"><b>78%</b><span>组件复用率</span></div>
+                <div class="kpi"><b>40%</b><span>开发提效</span></div>
+                <div class="kpi"><b>8</b><span>业务线接入</span></div>
+              </div>
+              <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Storybook</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/chenmo/atlas-design-system" target="_blank" rel="noopener">源码 ↗</a>
+                <a href="https://chenmo.github.io/atlas-design-system/" target="_blank" rel="noopener">组件文档 ↗</a>
+              </div>
+              <button type="button" class="proj-toggle" aria-expanded="false" aria-controls="detail-atlas">查看详情</button>
+            </div>
+            <div class="proj-stack proj-visual" aria-hidden="true">
+              <div class="lay lay-3">
+                <div class="lay-dots"><i></i><i></i><i></i></div>
+                <em>Design Tokens</em>
+                <div class="lay-swatches"><i></i><i></i><i></i><i></i></div>
+                <div class="lay-bar w1"></div>
+                <div class="lay-bar w2"></div>
+                <div class="lay-chip-row"><span class="lay-chip solid"></span><span class="lay-chip"></span></div>
+              </div>
+              <div class="lay lay-2">
+                <div class="lay-dots"><i></i><i></i><i></i></div>
+                <em>Components</em>
+                <div class="lay-bar w1"></div>
+                <div class="lay-bar w2"></div>
+                <div class="lay-chip-row"><span class="lay-chip"></span><span class="lay-chip solid"></span></div>
+              </div>
+              <div class="lay lay-1">
+                <div class="lay-dots"><i></i><i></i><i></i></div>
+                <em>Accessibility</em>
+                <div class="lay-bar w1"></div>
+                <div class="lay-bar w2"></div>
+                <div class="lay-chip-row"><span class="lay-chip"></span><span class="lay-chip"></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-detail" id="detail-atlas"><div><ol>
+            <li><b>背景</b>8 条业务线各写各的按钮和表单，样式不一致，重复代码越堆越多。</li>
+            <li><b>难点</b>组件 API 要兼容 8 个团队已有的用法，同时不能牺牲可访问性。</li>
+            <li><b>方案</b>用 Design Token 统一色板与间距，组件按 WAI-ARIA 规范重写，接入 Storybook 文档与自动化可访问性检查。</li>
+            <li><b>结果</b>60+ 组件上线，复用率 78%，新页面开发提效约 40%。</li>
+          </ol></div></div>
+        </article>
+
+        <!-- 展示卡：左右交替 -->
+        <div class="proj-showcase">
+          <article class="project showcase reveal">
+            <div class="proj-visual vis-pulse" aria-hidden="true">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><em>pulse-dashboard</em></div>
+                <div class="mock-chart"><i></i><i></i><i></i><i></i><i class="hot"></i><i></i><i></i></div>
+                <div class="mock-metrics"><span><b>250+</b>指标</span><span><b>-35%</b>首屏</span><span><b>30+</b>瓶颈</span></div>
+              </div>
+            </div>
+            <div class="showcase-info">
+              <span class="project-num">02</span>
+              <h3>Pulse 性能监控</h3>
+              <p class="proj-date">2024.10 — 2025.01 · 个人项目</p>
+              <p class="proj-desc">前端性能采集与看板，覆盖 <strong>250+ 指标</strong>，帮助团队定位 <strong>30+ 个性能瓶颈</strong>。采集脚本足够轻，Web Worker 做聚合，ECharts 做趋势看板与阈值告警。</p>
+              <div class="proj-kpis">
+                <div class="kpi"><b>250+</b><span>采集指标</span></div>
+                <div class="kpi"><b>35%</b><span>首屏均值改善</span></div>
+                <div class="kpi"><b>30+</b><span>定位瓶颈</span></div>
+              </div>
+              <div class="tags"><span>Vue 3</span><span>ECharts</span><span>Node.js</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/chenmo/pulse-perf" target="_blank" rel="noopener">源码 ↗</a>
+                <a href="https://chenmo.github.io/pulse-perf/" target="_blank" rel="noopener">在线演示 ↗</a>
+              </div>
+              <button type="button" class="proj-toggle" aria-expanded="false" aria-controls="detail-pulse">查看详情</button>
+              <div class="proj-detail" id="detail-pulse"><div><ol>
+                <li><b>背景</b>线上首屏慢，但团队没有统一的性能数据，优化基本靠感觉。</li>
+                <li><b>难点</b>采集脚本要足够轻，不能反过来拖慢业务页面本身。</li>
+                <li><b>方案</b>用 PerformanceObserver 采集 250+ 指标，Web Worker 做聚合，ECharts 做趋势看板与阈值告警。</li>
+                <li><b>结果</b>定位 30+ 个性能瓶颈，首屏均值改善 35%。</li>
+              </ol></div></div>
+            </div>
+          </article>
+          <article class="project showcase showcase-reverse reveal">
+            <div class="proj-visual vis-pen" aria-hidden="true">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><em>pen-editor</em></div>
+                <div class="mock-editor">
+                  <div class="mock-side"><i></i><i></i><i></i><i></i></div>
+                  <div class="mock-doc"><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w4"></i><span class="mock-bubble">AI 正在续写…</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-info">
+              <span class="project-num">03</span>
+              <h3>Pen AI 写作助手</h3>
+              <p class="proj-date">2025.04 — 2025.07 · 个人项目</p>
+              <p class="proj-desc">富文本编辑器与流式输出，支持 <strong>Markdown 实时渲染</strong>和<strong>多人协作光标</strong>。流式内容分片传输，按帧合并光标更新，写作体验接近本地应用。</p>
+              <div class="proj-kpis">
+                <div class="kpi"><b>2 万+</b><span>日活用户</span></div>
+                <div class="kpi"><b>18%</b><span>7 日留存提升</span></div>
+                <div class="kpi"><b>0.1%</b><span>崩溃率以下</span></div>
+              </div>
+              <div class="tags"><span>React</span><span>ProseMirror</span><span>WebSocket</span></div>
+              <div class="proj-links">
+                <a href="https://github.com/chenmo/pen-ai-writer" target="_blank" rel="noopener">源码 ↗</a>
+                <a href="https://chenmo.github.io/pen-ai-writer/" target="_blank" rel="noopener">在线演示 ↗</a>
+              </div>
+              <button type="button" class="proj-toggle" aria-expanded="false" aria-controls="detail-pen">查看详情</button>
+              <div class="proj-detail" id="detail-pen"><div><ol>
+                <li><b>背景</b>产品要在网页里接入 AI 写作，需要把富文本编辑与流式输出结合起来。</li>
+                <li><b>难点</b>流式内容与编辑器状态同步，多人协作光标还要不卡顿。</li>
+                <li><b>方案</b>基于 ProseMirror 搭建编辑器，WebSocket 分片传输流式内容，按帧合并光标更新。</li>
+                <li><b>结果</b>日活 2 万+，7 日留存提升 18%，编辑器崩溃率降到 0.1% 以下。</li>
+              </ol></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Works</span>
+        <h2>作品展示</h2>
+        <p class="sec-lead">平时写的小工具和练手作品，都开源在 GitHub 上。</p>
+        <div class="work-grid">
+          <article class="work reveal">
+            <div class="work-thumb work-1"><em>Color / Tool</em></div>
+            <div class="work-body">
+              <h3>ColorKit 渐变生成器</h3>
+              <p>输入两个颜色一键生成 CSS 渐变与配色方案，支持导出变量。</p>
+              <div class="tags"><span>Canvas</span><span>纯 JS</span></div>
+              <div class="work-links">
+                <a href="https://chenmo.github.io/colorkit/" target="_blank" rel="noopener">在线预览 ↗</a>
+                <a href="https://github.com/chenmo/colorkit" target="_blank" rel="noopener">源码 ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work-thumb work-2"><em>WebGL / Canvas</em></div>
+            <div class="work-body">
+              <h3>粒子照片墙</h3>
+              <p>把图片转换成粒子并随鼠标散开，周末练手的 Canvas 小实验。</p>
+              <div class="tags"><span>Canvas</span><span>动画</span></div>
+              <div class="work-links">
+                <a href="https://chenmo.github.io/particle-wall/" target="_blank" rel="noopener">在线预览 ↗</a>
+                <a href="https://github.com/chenmo/particle-wall" target="_blank" rel="noopener">源码 ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work-thumb work-3"><em>Markdown / Editor</em></div>
+            <div class="work-body">
+              <h3>Markdown 简历生成器</h3>
+              <p>写 Markdown 实时预览简历，一键导出 PDF，就是你现在看到的这份。</p>
+              <div class="tags"><span>React</span><span>Markdown</span></div>
+              <div class="work-links">
+                <a href="https://chenmo.github.io/md-resume/" target="_blank" rel="noopener">在线预览 ↗</a>
+                <a href="https://github.com/chenmo/md-resume" target="_blank" rel="noopener">源码 ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="work reveal">
+            <div class="work-thumb work-4"><em>CSS / UI</em></div>
+            <div class="work-body">
+              <h3>毛玻璃导航组件</h3>
+              <p>常驻毛玻璃导航：滚动高亮、深浅主题切换、缓动滚动一次搞定。<sup class="cite"><a href="#ref-2" aria-label="参考文献 2">[2]</a></sup></p>
+              <div class="tags"><span>CSS</span><span>交互设计</span></div>
+              <div class="work-links">
+                <a href="https://chenmo.github.io/glass-nav/" target="_blank" rel="noopener">在线预览 ↗</a>
+                <a href="https://github.com/chenmo/glass-nav" target="_blank" rel="noopener">源码 ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 校园经历 -->
+    <section id="campus" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Campus</span>
+        <h2>校园经历</h2>
+        <div class="has-sidenote">
+          <p class="sec-lead">在校期间的学生工作、学术任职、比赛与荣誉。<sup class="sn-ref">2</sup></p>
+          <aside class="sidenote">在校期间累计：授权软件著作权 2 项、国家发明专利 1 项、国家级期刊论文 1 篇，参与省重点研发项目 1 项。</aside>
+        </div>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-meta">
+              <strong class="job-company">院羽毛球队</strong>
+              <span class="job-role">队长</span>
+            </div>
+            <ul class="job-desc">
+              <li>统筹制定院队训练计划与梯队培养安排，带队备战本科校级羽毛球赛。</li>
+              <li>在任期间指导学院球队拿下本科校级羽毛球赛男单、混双两项金牌。</li>
+            </ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-meta">
+              <strong class="job-company">院新媒体中心 新闻编辑部</strong>
+              <span class="job-role">干事</span>
+            </div>
+            <ul class="job-desc">
+              <li>负责素材采集、文案撰写与稿件编辑，任期内参与编写学院公众号通讯稿 40 余篇，累计阅读量 5000+。</li>
+              <li>参与策划并制作院级节日活动，如「情暖中秋、新心相印」学院新生参观校园游览活动。</li>
+            </ul>
+          </article>
+          <article class="job reveal">
+            <div class="job-meta">
+              <strong class="job-company">院青年志愿者协会</strong>
+              <span class="job-role">秘书处部长</span>
+            </div>
+            <ul class="job-desc">
+              <li>统筹秘书处日常事务与后勤保障，协调各部门联动开展志愿服务。</li>
+              <li>多次组织志愿活动，「民情寻访、法律服务」万宝镇志愿服务获哈尔滨广电报导。</li>
+              <li>疫情期间多次协助学校完成图书馆清扫与核酸检测工作。</li>
+            </ul>
+          </article>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-card reveal">
+            <h3>会员身份及参与会议</h3>
+            <div class="campus-group">
+              <span class="group-label">会员身份</span>
+              <ul class="job-desc">
+                <li>吉林省智慧农业学会 学生会员</li>
+                <li>中国计算机学会 CCF 学生会员</li>
+                <li>中国计算机学会数字农业分会 学生会员</li>
+              </ul>
+            </div>
+            <div class="campus-group">
+              <span class="group-label">学生研究员</span>
+              <ul class="job-desc">
+                <li>吉林省未来农业重点实验室 学生研究员</li>
+                <li>吉林省精准农业与大数据工程研究中心 学生研究员</li>
+                <li>吉林省三江实验室智慧农业产业研发中心 学生研究员</li>
+              </ul>
+            </div>
+            <div class="campus-group">
+              <span class="group-label">参会人员</span>
+              <ul class="job-desc">
+                <li>第三届 CCF 数字农业大会 参会人员</li>
+                <li>中国农业工程学会第十届学术年会 参会人员</li>
+              </ul>
+            </div>
+            <div class="campus-group">
+              <span class="group-label">工作人员</span>
+              <ul class="job-desc">
+                <li>吉林省遥感学会 2025 学术年会 工作人员</li>
+                <li>第二届 CCF 中国图机器学习学术会议 工作人员</li>
+              </ul>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>比赛经历及荣誉奖励</h3>
+            <div class="campus-group">
+              <span class="group-label">竞赛荣誉</span>
+              <ul class="job-desc">
+                <li>荣获吉林省研究生虚拟现实大赛 省级三等奖</li>
+                <li>荣获黑龙江大学移动应用创新大赛 校级一等奖</li>
+                <li>荣获「万众一心，共战疫情」心理微电影 校级一等奖</li>
+              </ul>
+            </div>
+            <div class="campus-group">
+              <span class="group-label">软著与专利</span>
+              <ul class="job-desc">
+                <li>授权软件著作权《校园图书售卖系统》</li>
+                <li>授权软件著作权《电商货品数据分析以及个性推荐系统》</li>
+                <li>授权国家发明专利《一种平菇子实体品质分级预测模型构建方法和系统》</li>
+              </ul>
+            </div>
+            <div class="campus-group">
+              <span class="group-label">论文与项目</span>
+              <ul class="job-desc">
+                <li>发表国家级期刊学术论文《基于微信小程序的智慧化游学软件设计与实现》，已见刊《软件》，知网可查</li>
+                <li>完成国家级大学生创新创业训练计划项目《基于神经网络的知识图谱关系抽取技术研究》（202210212186）</li>
+                <li>参与吉林省科学技术厅重点研发项目《基于图像与光谱辅助识别的自动化菌落挑选系统》（20250201059GX）</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能清单 -->
+    <section id="skills" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Skills</span>
+        <h2>技能清单</h2>
+        <p class="sec-lead">常用的工具和一直在用的能力。</p>
+        <div class="skill-grid">
+          <div class="skill-card reveal">
+            <h3>前端核心</h3>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vue</span><span>Next.js</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>工程化</h3>
+            <div class="tags"><span>Vite</span><span>Webpack</span><span>Node.js</span><span>Vitest</span><span>CI / CD</span><span>性能优化</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>可视化与交互</h3>
+            <div class="tags"><span>ECharts</span><span>Canvas</span><span>SVG</span><span>动效</span><span>可访问性</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>设计与协作</h3>
+            <div class="tags"><span>Figma</span><span>Design Token</span><span>组件文档</span><span>技术分享</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 文章笔记（紧凑条带，外链入口） -->
+    <!-- 参考与延伸阅读：正文上标引用的落脚点 -->
+    <section id="notes" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">References</span>
+        <h2>参考与延伸阅读</h2>
+        <p class="sec-lead">平时写的一些技术笔记和复盘，完整列表在掘金主页。</p>
+        <ol class="refs reveal">
+          <li class="ref" id="ref-1">
+            <a class="ref-link" href="https://juejin.cn/post/7000000000000000001" target="_blank" rel="noopener">用 grid-template-rows 做丝滑的展开收起</a>
+            <span class="ref-src">掘金 · 2025.12 · CSS</span>
+          </li>
+          <li class="ref" id="ref-2">
+            <a class="ref-link" href="https://juejin.cn/post/7000000000000000002" target="_blank" rel="noopener">React 里把滚动高亮做对：一条判定线解决所有问题</a>
+            <span class="ref-src">掘金 · 2025.10 · React</span>
+          </li>
+          <li class="ref" id="ref-3">
+            <a class="ref-link" href="https://juejin.cn/post/7000000000000000003" target="_blank" rel="noopener">实习三个月，我学到的最有用的三件事</a>
+            <span class="ref-src">掘金 · 2025.08 · 随笔</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 联系我（深色区块，导航按钮「联系我」直达这里） -->
+    <section id="contact" class="sec">
+      <div class="wrap contact-wrap">
+        <span class="eyebrow">Contact</span>
+        <h2 class="contact-title">一起做点<br>有意思的东西。</h2>
+        <p class="sec-lead">正在寻找软件工程 / 机器视觉方向的工作机会，一周内可到岗。</p>
+        <div class="contact-mail">
+          <a href="mailto:Wangshuai_mat@outlook.com">Wangshuai_mat@outlook.com</a>
+          <button type="button" class="copy-btn" data-copy="Wangshuai_mat@outlook.com">复制邮箱</button>
+        </div>
+        <div class="contact-wechat">
+          <span>电话</span><strong>18345940955</strong>
+          <button type="button" class="copy-btn" data-copy="18345940955">复制电话</button>
+        </div>
+        <div class="contact-links">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://juejin.cn/" target="_blank" rel="noopener">掘金</a>
+          <a href="https://x.com/" target="_blank" rel="noopener">X / Twitter</a>
+        </div>
+        <footer class="foot"><span>© 2026 王帅</span><span>手写 HTML / CSS / JS · 无框架依赖</span></footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      document.documentElement.classList.add('js')
+
+      const wrapper = document.querySelector('[data-glass-nav]')
+      if (!wrapper) return
+      const nav = wrapper.querySelector('.nav')
+      const fab = document.querySelector('[data-fab]')
+      const pdfFabTop = document.querySelector('.pdf-fab')
+      const heroHint = document.querySelector('.hero-scroll')
+      const items = [...wrapper.querySelectorAll('.nav-item[href^="#"]')]
+      const blocks = [...document.querySelectorAll('main > section')]
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+
+      // 唯一判定线：导航高度 35% 处。区块边界越过它才算「到了」这个区块，高亮与主题永远同步
+      const line = () => {
+        // 用不随导航显隐位移的外层计算判定线，避免收起时 rect 变化影响高亮
+        const top = wrapper.getBoundingClientRect().top
+        return top - nav.offsetHeight * 0.5 + nav.offsetHeight * 0.35
+      }
+
+      // 缓动滚动：easeInOutCubic，时长随距离伸缩，比原生 smooth 柔和
+      let scrollRaf = 0
+      const cancelScroll = () => {
+        if (scrollRaf) cancelAnimationFrame(scrollRaf)
+        scrollRaf = 0
+      }
+      const scrollToY = (targetY) => {
+        cancelScroll()
+        const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight)
+        const to = Math.min(Math.max(0, targetY), maxY)
+        const from = window.scrollY
+        const distance = to - from
+        if (reduced || Math.abs(distance) < 1) {
+          window.scrollTo(0, to)
+          return
+        }
+        const duration = Math.min(1100, Math.max(520, Math.abs(distance) * 0.5))
+        const start = performance.now()
+        const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
+        const step = (now) => {
+          const progress = Math.min(1, (now - start) / duration)
+          window.scrollTo(0, from + distance * ease(progress))
+          if (progress < 1) scrollRaf = requestAnimationFrame(step)
+          else scrollRaf = 0
+        }
+        scrollRaf = requestAnimationFrame(step)
+      }
+
+      // 用户主动滚动/触摸时立刻让出控制权
+      window.addEventListener('wheel', cancelScroll, { passive: true })
+      window.addEventListener('touchstart', cancelScroll, { passive: true })
+      window.addEventListener('keydown', cancelScroll)
+
+      // 全页锚点都走缓动滚动，点击后区块顶部精确对齐视口顶部
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        const link = event.target.closest('a[href^="#"]')
+        if (!link) return
+        const id = link.getAttribute('href')
+        if (id === '#') return
+        const target = document.querySelector(id)
+        if (!target) return
+        event.preventDefault()
+        scrollToY(target.getBoundingClientRect().top + window.scrollY)
+        history.replaceState(null, '', id)
+      })
+
+      // 项目详情展开 / 收起：默认全部收起
+      document.querySelectorAll('.proj-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.project')
+          const open = card.classList.toggle('is-open')
+          btn.setAttribute('aria-expanded', String(open))
+          btn.textContent = open ? '收起详情' : '查看详情'
+        })
+      })
+
+      // 右下角浮动导航：展开 / 收起
+      if (fab) {
+        const fabBtn = fab.querySelector('.fab-btn')
+        const nowToggle = fab.querySelector('[data-now-toggle]')
+        const nowPop = fab.querySelector('[data-now-pop]')
+        const setNow = (open) => {
+          if (!nowToggle || !nowPop) return
+          nowPop.classList.toggle('is-open', open)
+          nowToggle.setAttribute('aria-expanded', String(open))
+        }
+        const setFab = (open) => {
+          fab.classList.toggle('is-open', open)
+          fabBtn.setAttribute('aria-expanded', String(open))
+          if (!open) setNow(false)
+        }
+        fabBtn.addEventListener('click', () => setFab(!fab.classList.contains('is-open')))
+        fab.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setFab(false)))
+
+        // 「最近在做」：在面板里展开 / 收起清单小模块，再次点击收回
+        if (nowToggle && nowPop) {
+          nowToggle.addEventListener('click', () => setNow(!nowPop.classList.contains('is-open')))
+        }
+        document.addEventListener('click', (event) => {
+          if (fab.classList.contains('is-open') && !fab.contains(event.target)) setFab(false)
+        })
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') setFab(false)
+        })
+      }
+
+      // 滚动时：高亮对应菜单项，按当前区块的 data-nav-theme 切换深浅
+      let ticking = false
+      const update = () => {
+        ticking = false
+        const y = line()
+        const current = blocks.filter((el) => el.getBoundingClientRect().top <= y).pop() || null
+
+        for (const item of items) {
+          const active = !!current && item.getAttribute('href') === '#' + current.id
+          item.classList.toggle('is-active', active)
+          if (active) item.setAttribute('aria-current', 'true')
+          else item.removeAttribute('aria-current')
+        }
+
+        nav.classList.toggle('is-dark', !!current && current.dataset.navTheme === 'dark')
+        if (fab) fab.classList.toggle('is-dark', !!current && current.dataset.navTheme === 'dark')
+
+        // 首屏隐藏；向下滑动超过 100px 后弹入，回到首屏（scrollY <= 100）再次收起
+        const navShown = window.scrollY > 100
+        wrapper.classList.toggle('is-visible', navShown)
+
+        // 右下角 PDF 按钮跟大导航同一套显隐逻辑：首屏不出现，滚过 100px 弹入，回顶部收起
+        if (pdfFabTop) pdfFabTop.classList.toggle('is-shown', navShown)
+
+        // 右上角加号导航跟大导航一起出现 / 消失；隐藏时顺手收起面板
+        if (fab) {
+          fab.classList.toggle('is-shown', navShown)
+          if (!navShown) {
+            fab.classList.remove('is-open')
+            const fabBtn = fab.querySelector('.fab-btn')
+            if (fabBtn) fabBtn.setAttribute('aria-expanded', 'false')
+            const nowToggle = fab.querySelector('[data-now-toggle]')
+            const nowPop = fab.querySelector('[data-now-pop]')
+            if (nowToggle && nowPop) {
+              nowPop.classList.remove('is-open')
+              nowToggle.setAttribute('aria-expanded', 'false')
+            }
+          }
+        }
+
+        // 首屏底部「向下滑动」提示：桌面/平板固定在视口底部，离开首屏（滚动超过 80px）淡出；
+        // 窄屏是随内容排在资料卡下方，会自然随页面滚走，不需要额外隐藏
+        if (heroHint) {
+          const fixedHint = getComputedStyle(heroHint).position === 'fixed'
+          heroHint.classList.toggle('is-hidden', fixedHint && window.scrollY > 80)
+        }
+      }
+
+      window.addEventListener('scroll', () => {
+        if (ticking) return
+        ticking = true
+        requestAnimationFrame(update)
+      }, { passive: true })
+      window.addEventListener('resize', update)
+      update()
+
+      // 进入视口的淡入上移
+      const reveals = [...document.querySelectorAll('.reveal')]
+      if (reduced || !('IntersectionObserver' in window)) {
+        reveals.forEach((el) => el.classList.add('in'))
+      } else {
+        const io = new IntersectionObserver((entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue
+            entry.target.classList.add('in')
+            io.unobserve(entry.target)
+          }
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' })
+        reveals.forEach((el) => io.observe(el))
+      }
+
+      // 复制邮箱 / 微信号
+      document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const text = btn.dataset.copy
+          const done = () => {
+            const old = btn.textContent
+            btn.textContent = '已复制 ✓'
+            setTimeout(() => { btn.textContent = old }, 1600)
+          }
+          try {
+            await navigator.clipboard.writeText(text)
+            done()
+          } catch {
+            const input = document.createElement('input')
+            input.value = text
+            document.body.appendChild(input)
+            input.select()
+            try { document.execCommand('copy'); done() } catch {}
+            input.remove()
+          }
+        })
+      })
+
+      // PDF 简历：从右下角按钮圆形扩散到全屏；再点一次收回
+      const pdfViewer = document.querySelector('[data-pdf-viewer]')
+      const pdfFab = document.querySelector('.pdf-fab')
+      if (pdfViewer && pdfFab) {
+        const pdfFrame = pdfViewer.querySelector('iframe')
+        let pdfLoaded = false
+        let pdfTimer = 0
+        // 页面空闲时先把 iframe 的 src 设好让 PDF 预先加载，打开时不再现加载
+        const preloadPdf = () => {
+          if (pdfLoaded) return
+          pdfFrame.src = pdfFrame.dataset.src
+          pdfLoaded = true
+        }
+        if ('requestIdleCallback' in window) requestIdleCallback(preloadPdf, { timeout: 2500 })
+        else setTimeout(preloadPdf, 1200)
+        const setPdf = (open) => {
+          clearTimeout(pdfTimer)
+          if (open) {
+            if (fab) {
+              fab.classList.remove('is-open')
+              fab.querySelector('.fab-btn').setAttribute('aria-expanded', 'false')
+              const nowToggle = fab.querySelector('[data-now-toggle]')
+              const nowPop = fab.querySelector('[data-now-pop]')
+              if (nowToggle && nowPop) {
+                nowPop.classList.remove('is-open')
+                nowToggle.setAttribute('aria-expanded', 'false')
+              }
+            }
+            // 首屏直接打开时右下角按钮还藏在视口下方（transform 带 84px 位移），
+            // 用不受 transform 影响的布局位置（offsetLeft/offsetTop）算圆心，扩散才从按钮最终位置出发
+            const cx = pdfFab.offsetLeft + pdfFab.offsetWidth / 2
+            const cy = pdfFab.offsetTop + pdfFab.offsetHeight / 2
+            pdfViewer.style.setProperty('--pdf-x', Math.round(cx) + 'px')
+            pdfViewer.style.setProperty('--pdf-y', Math.round(cy) + 'px')
+            pdfViewer.style.setProperty('--pdf-r', Math.ceil(Math.hypot(window.innerWidth, window.innerHeight)) + 'px')
+            preloadPdf()
+            // 先回到「起始态」并强制重排，再在下一帧加 is-open：
+            // 保证从 circle(0) 真正开始过渡，而不是同帧修改导致第一帧就跳到终态（看起来就是闪一下）
+            pdfViewer.classList.remove('is-open')
+            void pdfViewer.offsetWidth
+            requestAnimationFrame(() => {
+              pdfViewer.classList.add('is-open')
+              pdfViewer.setAttribute('aria-hidden', 'false')
+            })
+            document.body.classList.add('pdf-open')
+            pdfFab.classList.add('is-open')
+            pdfFab.setAttribute('aria-expanded', 'true')
+            pdfFab.setAttribute('aria-label', '关闭 PDF 预览')
+          } else {
+            pdfViewer.classList.remove('is-open')
+            pdfViewer.setAttribute('aria-hidden', 'true')
+            document.body.classList.remove('pdf-open')
+            pdfFab.classList.remove('is-open')
+            pdfFab.setAttribute('aria-expanded', 'false')
+            pdfFab.setAttribute('aria-label', '查看 PDF 简历')
+          }
+        }
+        document.querySelectorAll('[data-pdf-toggle]').forEach((btn) => {
+          btn.addEventListener('click', () => setPdf(!pdfViewer.classList.contains('is-open')))
+        })
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && pdfViewer.classList.contains('is-open')) setPdf(false)
+        })
+      }
+
+      // 上标引用：点击后跳到参考文献条目并高亮 2 秒
+      let citeTimer = 0
+      document.querySelectorAll('.cite a[href^="#ref-"]').forEach((a) => {
+        a.addEventListener('click', () => {
+          const target = document.getElementById(a.getAttribute('href').slice(1))
+          if (!target) return
+          clearTimeout(citeTimer)
+          document.querySelectorAll('.ref.cite-flash').forEach((el) => el.classList.remove('cite-flash'))
+          target.classList.add('cite-flash')
+          citeTimer = setTimeout(() => target.classList.remove('cite-flash'), 2000)
+        })
+      })
+    })()
+  </script>
+</body>
+</html>

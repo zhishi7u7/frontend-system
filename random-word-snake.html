@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Random Word Snake</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { display: grid; place-items: center; background: #ffffff; overflow: hidden; }
+  #stage svg { display: block; width: min(96vw, 1500px); height: auto; }
+  #label { position: fixed; right: 16px; top: 12px; font: 12px/1.4 ui-monospace, Menlo, monospace;
+           color: #9aa0a6; letter-spacing: .1em; user-select: none; }
+  #err { position: fixed; left: 12px; bottom: 12px; font: 12px/1.4 monospace; color: #c00; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="label"></div>
+<div id="err"></div>
+<script src="./random-word-snake.js"></script>
+</body>
+</html>
