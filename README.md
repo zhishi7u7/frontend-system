@@ -6,6 +6,10 @@
 
 `random-word-snake.html` 是主入口，直接用浏览器打开即可（需与 `random-word-snake.js` 放在同一目录）。
 
+演示动画（HAPPY，含闪烁前导与吃格全程）：
+
+![贪吃蛇吃字母演示](random-word-snake-demo.gif)
+
 效果：
 - 每次打开随机挑选一个英文单词并转成大写，当前词库：HAPPY、WANGSHUAI、LONGJIANG、YUANCHENG、CHANPIN、HEIHE、HAERBIN。
 - 开始前整词明暗闪烁 3 次（约 3 秒），随后蛇从起点出发。
@@ -26,6 +30,7 @@
 - `glass-nav-demo.html` / `glass-nav.css` / `glass-nav.js`：毛玻璃导航栏演示。
 - `index.html`、`resume-demo.html`、`resume-cyanotype.html`、`resume-distill.html`：简历 / 主页演示页面。
 - `resume.pdf`：简历 PDF。
+- `random-word-snake-demo.gif`：演示动画（30 帧，覆盖闪烁与吃格全程）。
 - `random-word-snake-preview.png`、`happy-snake-preview.png`：动画预览截图。
 
 ## 说明
