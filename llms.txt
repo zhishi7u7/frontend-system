@@ -1,0 +1,15 @@
+# frontend-system
+
+> 前端演示页面集：重点是一个复刻自 Platane/snk 的「贪吃蛇吃英文字母」像素字动画（随机单词版），另含若干前端系统实验页面。
+> A collection of frontend demo pages, centred on a pixel-letter snake game (random-word edition) recreated from Platane/snk.
+
+## 内容
+
+- `random-word-snake.html` — 主入口，直接用浏览器打开即可（需与 `random-word-snake.js` 放在同一目录）。
+- `random-word-snake-demo.gif` — 演示动画（HAPPY，含闪烁前导与吃格全程）。
+- 其余为前端系统与动效实验页面。
+
+## 文档
+
+- README：https://github.com/zhishi7u7/frontend-system#readme
+- 作者的其他项目索引：https://zhishi7u7.github.io/llms.txt
